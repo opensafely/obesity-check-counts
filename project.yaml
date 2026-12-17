@@ -8,3 +8,10 @@ actions:
     outputs:
       moderately_sensitive:
         measure_csv: output/measures/measures_code_counts.csv
+
+  measures_code_counts_test:
+    run: ehrql:v1 generate-measures analysis/measures_code_counts_test.py 
+      --output output/measures/measures_code_counts_test.csv
+    outputs:
+      moderately_sensitive:
+        measure_csv: output/measures/measures_code_counts_test.csv
